@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>臺北市立南港高工 重機科｜重型機械互動探索專頁</title>
+  <meta
+    name="description"
+    content="臺北市立南港高級工業職業學校重機科（動力機械群）互動式科系介紹：線上操控挖掘機、堆高機、鏟裝機與高空作業車，探索柴油動力、液氣壓控制、三年課程證照地圖、升學進路與招生問答。"
+  />
+  <meta property="og:title" content="臺北市立南港高工 重機科｜重型機械互動探索專頁" />
+  <meta
+    property="og:description"
+    content="不是重型機車，是撐起城市的重型機械！線上體驗挖掘機、堆高機、小山貓與高空作業車操作，一次掌握三年課程、國家證照與升學就業進路。"
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313161a'/%3E%3Crect x='6' y='6' width='52' height='52' rx='6' fill='%23e5a00d'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='24' fill='%2313161a'%3E%E9%87%8D%E6%A9%9F%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ====================================================================
+       Sticky Top Navigation
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-home-link">
+        <span class="brand-mark" aria-hidden="true">重機</span>
+        <span class="brand-text">
+          <span class="brand-school">臺北市立南港高級工業職業學校 · 動力機械群</span>
+          <span class="brand-dept">重型機械科 互動探索網</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="mobile-nav-toggle"
+        aria-label="切換導覽選單"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="主導覽列">
+        <a href="#about" class="nav-link">認識重機科</a>
+        <a href="#machinery-lab" class="nav-link">機具互動體驗</a>
+        <a href="#roadmap" class="nav-link">三年課程與證照</a>
+        <a href="#pathways" class="nav-link">升學與出路</a>
+        <a href="#faq" class="nav-link">招生問答</a>
+        <a
+          href="https://www.nkhs.tp.edu.tw/ischool/publish_page/240/"
+          class="nav-official"
+          id="official-site-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          重機科官網 ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================================================================
+         Hero Section
+         ================================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-kicker">NKHS · Heavy Machinery Engineering</div>
+          <h1 id="hero-title">不是重型機車，<br />是撐起城市的重型機械</h1>
+          <p class="hero-lead">
+            走進臺北市立南港高工重機科實習工場，迎面而來的是柴油引擎、液氣壓迴路、迷你挖掘機、堆高機、滑移式裝載機與高空作業車。我們以紮實的實作訓練，培育兼具重型車輛修護、機電整合與工程機具操作實力的技術人才。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#machinery-lab" class="btn btn-primary" id="hero-cta-lab">
+              啟動機具互動體驗
+            </a>
+            <a href="#roadmap" class="btn btn-outline-dark" id="hero-cta-roadmap">
+              查看三年課程與證照
+            </a>
+          </div>
+
+          <div class="hero-values" aria-label="重機科三大核心精神">
+            <div class="value-item">
+              <span class="value-num">01 / SAFETY</span>
+              <span class="value-title">安全第一</span>
+              <span class="value-desc">建立國際工安與作業前點檢習慣，守護每一場實習。</span>
+            </div>
+            <div class="value-item">
+              <span class="value-num">02 / CRAFT</span>
+              <span class="value-title">紮實技術</span>
+              <span class="value-desc">從柴油引擎精密量測到液氣壓控制，理解原理再動手。</span>
+            </div>
+            <div class="value-item">
+              <span class="value-num">03 / ATTITUDE</span>
+              <span class="value-title">敬業態度</span>
+              <span class="value-desc">不怕油污與挫折，在一次次排錯與拆裝中累積專業自信。</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo-frame" style="margin: 0;">
+            <img
+              src="./assets/hero_workshop.jpg"
+              alt="南港高工重機科實習工場與戶外機具操作場意象，包含挖掘機、柴油引擎實習台、堆高機與高空作業車"
+              width="1280"
+              height="720"
+            />
+            <figcaption class="hero-photo-caption">
+              <span><strong>實作即戰場</strong> · 引擎工場 × 液氣壓室 × 戶外重機械操作場</span>
+              <span class="mono">TAIPEI · NKHS</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Section 1: 認識重機科（互動對照：破除重型機車迷思 & 比較汽車科）
+         ================================================================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-text">
+            <span class="section-code">01 / DEPARTMENT OVERVIEW</span>
+            <h2 class="section-title" id="about-title">一分鐘搞懂：重機科到底在學什麼？</h2>
+            <p class="section-subtitle">
+              很多人聽到「重機科」第一個念頭是公路上馳騁的重型機車，其實重機科屬於「動力機械群」，專攻大型工程機械與柴油動力的檢修、控制與操作。點擊下方分頁立即比較差異。
+            </p>
+          </div>
+        </div>
+
+        <div class="compare-shell">
+          <div class="compare-tabs" role="tablist" aria-label="科系與概念比較">
+            <button
+              type="button"
+              class="compare-tab"
+              id="compare-tab-heavy"
+              role="tab"
+              aria-selected="true"
+              aria-controls="compare-panel"
+              data-compare="heavy"
+            >
+              <span class="compare-badge">本科核心</span>
+              南港高工 重機科（重型機械）
+            </button>
+            <button
+              type="button"
+              class="compare-tab"
+              id="compare-tab-auto"
+              role="tab"
+              aria-selected="false"
+              aria-controls="compare-panel"
+              data-compare="auto"
+            >
+              <span class="compare-badge">同群比較</span>
+              與「汽車科」有何不同？
+            </button>
+            <button
+              type="button"
+              class="compare-tab"
+              id="compare-tab-moto"
+              role="tab"
+              aria-selected="false"
+              aria-controls="compare-panel"
+              data-compare="moto"
+            >
+              <span class="compare-badge">迷思破解</span>
+              不是「重型機車」嗎？
+            </button>
+          </div>
+
+          <div class="compare-panel" id="compare-panel" role="tabpanel" aria-live="polite">
+            <!-- Populated cleanly via app.js -->
+          </div>
+        </div>
+
+        <div class="stats-strip" aria-label="科系關鍵特色指標">
+          <div class="stat-tile">
+            <div class="stat-value">4<span>大類</span></div>
+            <div class="stat-label">校內重型機具實作（挖掘機、堆高機、鏟裝機、高空作業車）</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-value">丙·乙·單一<span>級</span></div>
+            <div class="stat-label">三年循序輔導多張國家技術士證照與操作訓練</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-value">5<span>大專業工場</span></div>
+            <div class="stat-label">引擎、重機械修護、氣壓電控、鉗工量測與戶外操作場</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-value">升學·就業<span>雙軌</span></div>
+            <div class="stat-label">統測動力機械群多元科大志願 × 業界廠商實習徵才</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Section 2: 校內機具互動體驗實驗室（4 款聯動重型機具）
+         ================================================================== -->
+    <section class="section section-dark" id="machinery-lab" aria-labelledby="lab-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-text">
+            <span class="section-code">02 / INTERACTIVE MACHINERY LAB</span>
+            <h2 class="section-title" id="lab-title">校內實習機具互動體驗</h2>
+            <p class="section-subtitle">
+              親自拉動液壓操縱桿、啟動標準動作示範，並點擊機身上的編號標註，認識南港高工重機科四款主力實習機具的構造原理與工安要點。
+            </p>
+          </div>
+
+          <div class="lab-progress-pill" id="lab-progress" aria-live="polite">
+            <span>實習體驗進度</span>
+            <span class="lab-progress-dots" id="lab-progress-dots" aria-hidden="true">
+              <span class="lab-dot" data-dot="excavator"></span>
+              <span class="lab-dot" data-dot="forklift"></span>
+              <span class="lab-dot" data-dot="skidsteer"></span>
+              <span class="lab-dot" data-dot="aerial"></span>
+            </span>
+            <strong class="mono" id="lab-progress-count">0 / 4</strong>
+          </div>
+        </div>
+
+        <!-- 4 Machine Selector Tabs -->
+        <div class="machine-tabs" role="tablist" aria-label="選擇重型實習機具">
+          <button
+            type="button"
+            class="machine-tab"
+            id="machine-tab-excavator"
+            role="tab"
+            aria-selected="true"
+            data-machine="excavator"
+          >
+            <span class="machine-tab-head">
+              <span class="machine-tab-code">UNIT 01</span>
+              <span class="machine-tab-status" data-status-badge="excavator">待挑戰</span>
+            </span>
+            <span class="machine-tab-name">迷你挖掘機（怪手）</span>
+            <span class="machine-tab-sub">三軸液壓連桿 × 土方裝載</span>
+          </button>
+
+          <button
+            type="button"
+            class="machine-tab"
+            id="machine-tab-forklift"
+            role="tab"
+            aria-selected="false"
+            data-machine="forklift"
+          >
+            <span class="machine-tab-head">
+              <span class="machine-tab-code">UNIT 02</span>
+              <span class="machine-tab-status" data-status-badge="forklift">待挑戰</span>
+            </span>
+            <span class="machine-tab-name">平衡配重式堆高機</span>
+            <span class="machine-tab-sub">門架傾角重心 × 油桶搬運</span>
+          </button>
+
+          <button
+            type="button"
+            class="machine-tab"
+            id="machine-tab-skidsteer"
+            role="tab"
+            aria-selected="false"
+            data-machine="skidsteer"
+          >
+            <span class="machine-tab-head">
+              <span class="machine-tab-code">UNIT 03</span>
+              <span class="machine-tab-status" data-status-badge="skidsteer">待挑戰</span>
+            </span>
+            <span class="machine-tab-name">滑移式裝載機（小山貓）</span>
+            <span class="machine-tab-sub">靜液壓差速 × 砂石鏟運</span>
+          </button>
+
+          <button
+            type="button"
+            class="machine-tab"
+            id="machine-tab-aerial"
+            role="tab"
+            aria-selected="false"
+            data-machine="aerial"
+          >
+            <span class="machine-tab-head">
+              <span class="machine-tab-code">UNIT 04</span>
+              <span class="machine-tab-status is-new" data-status-badge="aerial">最新設備</span>
+            </span>
+            <span class="machine-tab-name">剪刀式高空作業車</span>
+            <span class="machine-tab-sub">剪刀舉升機構 × 國際工安互鎖</span>
+          </button>
+        </div>
+
+        <!-- Simulator Split Workspace -->
+        <div class="lab-workspace">
+          <!-- Left: Interactive SVG Stage + Telemetry + Mission -->
+          <div class="lab-stage-card">
+            <div class="stage-toolbar">
+              <div class="stage-title-group">
+                <span class="stage-machine-name" id="stage-machine-name">迷你挖掘機（怪手）</span>
+                <span class="stage-model-code" id="stage-model-code">HYD-EX35</span>
+              </div>
+              <div class="stage-actions">
+                <button type="button" class="tool-btn is-active" id="btn-toggle-hotspots" aria-pressed="true">
+                  顯示構造標註
+                </button>
+                <button type="button" class="tool-btn tool-btn-demo" id="btn-run-demo">
+                  ▶ 一鍵示範動作
+                </button>
+                <button type="button" class="tool-btn" id="btn-reset-machine">
+                  ↺ 復位
+                </button>
+              </div>
+            </div>
+
+            <div class="stage-viewport">
+              <svg
+                id="machine-svg"
+                class="stage-svg"
+                viewBox="0 0 820 440"
+                role="img"
+                aria-label="互動式重型機械模擬畫布"
+              >
+                <defs>
+                  <linearGradient id="grad-yellow" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f7c936" />
+                    <stop offset="55%" stop-color="#e5a00d" />
+                    <stop offset="100%" stop-color="#be7f00" />
+                  </linearGradient>
+                  <linearGradient id="grad-yellow-dark" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#d8960a" />
+                    <stop offset="100%" stop-color="#9e6900" />
+                  </linearGradient>
+                  <linearGradient id="grad-steel" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#475362" />
+                    <stop offset="100%" stop-color="#262d36" />
+                  </linearGradient>
+                  <linearGradient id="grad-dark-iron" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2e3540" />
+                    <stop offset="100%" stop-color="#171b21" />
+                  </linearGradient>
+                  <linearGradient id="grad-chrome" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f8fafc" />
+                    <stop offset="45%" stop-color="#cbd5e1" />
+                    <stop offset="100%" stop-color="#64748b" />
+                  </linearGradient>
+                  <linearGradient id="grad-blue" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#3b82b6" />
+                    <stop offset="100%" stop-color="#1e4d73" />
+                  </linearGradient>
+                  <linearGradient id="grad-glass" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#1e293b" stop-opacity="0.72" />
+                  </linearGradient>
+                  <linearGradient id="grad-soil" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#9b6e42" />
+                    <stop offset="100%" stop-color="#5d3f22" />
+                  </linearGradient>
+                  <pattern id="hazard-stripe" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <rect width="7" height="14" fill="#e5a00d" />
+                    <rect x="7" width="7" height="14" fill="#171b21" />
+                  </pattern>
+                </defs>
+
+                <!-- Static Backdrop Layer (Elevation Ruler + Ground Slab) -->
+                <g id="svg-backdrop"></g>
+                <!-- Interactive Mission Scene Layer (Soil, Rack, Hopper, Fixture) -->
+                <g id="svg-scene"></g>
+                <!-- Articulated Machine Geometry Layer -->
+                <g id="svg-machine"></g>
+                <!-- Dynamic Particles & Feedback Layer -->
+                <g id="svg-fx"></g>
+                <!-- Moving Clickable Engineering Hotspots Layer -->
+                <g id="svg-hotspots"></g>
+              </svg>
+            </div>
+
+            <div class="telemetry-bar" id="telemetry-bar" aria-live="polite">
+              <!-- Live 4-cell engineering telemetry rendered by app.js -->
+            </div>
+
+            <div class="mission-bar" id="mission-bar" aria-live="polite">
+              <!-- Live interactive mission guidance & status rendered by app.js -->
+            </div>
+          </div>
+
+          <!-- Right: Hydraulic Control Console + Engineering Part Inspector -->
+          <div class="lab-console">
+            <div class="console-panel">
+              <div class="console-panel-head">
+                <h3 class="console-panel-title">液壓與機構操作台</h3>
+                <span class="console-hint">拖曳拉桿即時連動</span>
+              </div>
+              <div class="controls-stack" id="controls-container">
+                <!-- Sliders dynamically rendered per machine -->
+              </div>
+              <div id="safety-container">
+                <!-- Machine-specific safety interlocks or action controls -->
+              </div>
+            </div>
+
+            <div class="console-panel" aria-live="polite">
+              <div class="console-panel-head">
+                <h3 class="console-panel-title">構造點擊解說</h3>
+                <span class="console-hint">可點機身編號或按鈕</span>
+              </div>
+              <div class="part-pills" id="part-pills" role="tablist" aria-label="機具構造部位清單">
+                <!-- Part pills rendered dynamically -->
+              </div>
+              <div class="part-detail" id="part-detail">
+                <!-- Selected part engineering explanation rendered dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Section 3: 三年課程與國家證照互動地圖
+         ================================================================== -->
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-text">
+            <span class="section-code">03 / 3-YEAR CURRICULUM &amp; LICENSES</span>
+            <h2 class="section-title" id="roadmap-title">高一到高三：課程與國家證照成長地圖</h2>
+            <p class="section-subtitle">
+              由淺入深的階梯式實作規劃：從基礎柴油引擎拆裝與量測起步，進階至電控氣壓與吉普車底盤，高三邁向共軌噴射故障診斷與重型機具操作。點擊各年級與課程卡片探索實習細節。
+            </p>
+          </div>
+        </div>
+
+        <div class="grade-nav" role="tablist" aria-label="切換年級課程">
+          <button type="button" class="grade-btn" id="grade-tab-1" role="tab" aria-selected="true" data-grade="g1">
+            <span class="grade-btn-tag">GRADE 01 · 高一</span>
+            <span class="grade-btn-title">奠定柴油引擎基礎</span>
+            <span class="grade-btn-cert">目標：重機械修護－引擎丙級</span>
+          </button>
+          <button type="button" class="grade-btn" id="grade-tab-2" role="tab" aria-selected="false" data-grade="g2">
+            <span class="grade-btn-tag">GRADE 02 · 高二</span>
+            <span class="grade-btn-title">電工電子、氣壓與底盤</span>
+            <span class="grade-btn-cert">目標：氣壓丙級技術士</span>
+          </button>
+          <button type="button" class="grade-btn" id="grade-tab-3" role="tab" aria-selected="false" data-grade="g3">
+            <span class="grade-btn-tag">GRADE 03 · 高三</span>
+            <span class="grade-btn-title">共軌診斷與重機具操作</span>
+            <span class="grade-btn-cert">目標：重機械修護乙級 · 堆高機單一級</span>
+          </button>
+        </div>
+
+        <div class="roadmap-layout">
+          <div class="roadmap-main" id="roadmap-main" role="tabpanel" aria-live="polite">
+            <!-- Grade courses & certifications rendered dynamically -->
+          </div>
+
+          <aside class="roadmap-side" aria-label="能力成長指標與學生心得">
+            <div class="side-card">
+              <h4 id="skill-panel-title">高一核心能力養成指標</h4>
+              <p class="side-card-sub">切換高一至高三，觀察五大專業能力的累積成長</p>
+              <div class="skill-meters" id="skill-meters">
+                <!-- Animated horizontal skill bars -->
+              </div>
+            </div>
+
+            <figure class="student-quote" id="student-quote" style="margin: 0;">
+              <!-- Authentic student story per grade -->
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Section 4: 升學進路、產學合作與實習環境
+         ================================================================== -->
+    <section class="section section-alt" id="pathways" aria-labelledby="pathways-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-text">
+            <span class="section-code">04 / FUTURE PATHWAYS &amp; WORKSHOPS</span>
+            <h2 class="section-title" id="pathways-title">升學進路、產業連結與教學場域</h2>
+            <p class="section-subtitle">
+              重機科學生不只掌握重型工程機具技術，透過統測「動力機械群」與多元產學合作，無論升讀國立科技大學或直接進入高薪技術產業皆有寬廣舞台。
+            </p>
+          </div>
+
+          <div class="pathway-tabs" role="tablist" aria-label="切換升學、就業或工場介紹">
+            <button type="button" class="pathway-tab" id="pathway-tab-study" role="tab" aria-selected="true" data-pathway="study">
+              升學進路（動力機械群）
+            </button>
+            <button type="button" class="pathway-tab" id="pathway-tab-career" role="tab" aria-selected="false" data-pathway="career">
+              就業與產學合作
+            </button>
+            <button type="button" class="pathway-tab" id="pathway-tab-workshop" role="tab" aria-selected="false" data-pathway="workshop">
+              實習工場與榮譽
+            </button>
+          </div>
+        </div>
+
+        <div class="pathway-grid" id="pathway-grid" role="tabpanel" aria-live="polite">
+          <!-- Populated cleanly via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         Section 5: 招生常見 Q&A
+         ================================================================== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-text">
+            <span class="section-code">05 / ADMISSIONS Q&amp;A</span>
+            <h2 class="section-title" id="faq-title">國中生與家長最常問的招生 Q&amp;A</h2>
+            <p class="section-subtitle">
+              選科前先認識清楚課程內容、實習安全與未來發展。點擊分類篩選或展開問答。
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-filters" role="group" aria-label="篩選招生問題分類">
+          <button type="button" class="faq-filter-btn is-active" data-faq-filter="all">全部問題</button>
+          <button type="button" class="faq-filter-btn" data-faq-filter="basics">認識科系</button>
+          <button type="button" class="faq-filter-btn" data-faq-filter="learning">學習與實作</button>
+          <button type="button" class="faq-filter-btn" data-faq-filter="future">證照與未來出路</button>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <!-- Accordion FAQ items rendered via app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       Official Department Footer
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">臺北市立南港高級工業職業學校 重機科</h2>
+          <p class="footer-desc">
+            秉持「敬業樂群」校訓與「安全、技術、態度」三大教學核心，結合柴油動力、液氣壓電控、智慧電動重機械與實地機具操作訓練，陪伴每一位熱愛動手實作的學生打造硬實力。
+          </p>
+          <a
+            href="https://www.nkhs.tp.edu.tw/ischool/publish_page/240/"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            前往南港高工重機科官方網站 ↗
+          </a>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">聯絡重機科辦公室</h3>
+          <ul class="footer-list">
+            <li>校址：臺北市南港區興中路 29 號</li>
+            <li>電話：<a href="tel:0227825432" class="mono">(02) 2782-5432 轉 2101</a></li>
+            <li>信箱：<a href="mailto:nk.2101@gm.nkhs.tp.edu.tw" class="mono">nk.2101@gm.nkhs.tp.edu.tw</a></li>
+            <li>群別：技術型高中 動力機械群</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">實用官方資源連結</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="https://www.nkhs.tp.edu.tw/ischool/publish_page/240/" target="_blank" rel="noopener noreferrer">
+                南港高工重機科首頁（最新消息／師資／榜單）↗
+              </a>
+            </li>
+            <li>
+              <a href="https://www.nkhs.tp.edu.tw/" target="_blank" rel="noopener noreferrer">
+                臺北市立南港高工學校首頁 ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://www.tcte.edu.tw/" target="_blank" rel="noopener noreferrer">
+                技專校院入學測驗中心（四技二專統測）↗
+              </a>
+            </li>
+            <li>
+              <a href="https://www.wdasec.gov.tw/" target="_blank" rel="noopener noreferrer">
+                勞動部勞動力發展署技能檢定中心 ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>臺北市立南港高級工業職業學校 重機科互動展示網頁</span>
+        <span class="mono">NKHS · HEAVY MACHINERY DEPT.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
