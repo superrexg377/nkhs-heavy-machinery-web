@@ -391,21 +391,10 @@
               </svg>
             </div>
 
-            <div class="telemetry-bar" id="telemetry-bar" aria-live="polite">
-              <!-- Live 4-cell engineering telemetry rendered by app.js -->
-            </div>
-
-            <div class="mission-bar" id="mission-bar" aria-live="polite">
-              <!-- Live interactive mission guidance & status rendered by app.js -->
-            </div>
-          </div>
-
-          <!-- Right: Hydraulic Control Console + Engineering Part Inspector -->
-          <div class="lab-console">
-            <div class="console-panel">
-              <div class="console-panel-head">
+            <div class="stage-controls-dock">
+              <div class="controls-dock-head">
                 <h3 class="console-panel-title">液壓與機構操作台</h3>
-                <span class="console-hint">拖曳拉桿即時連動</span>
+                <span class="console-hint">拖曳拉桿即時連動上方機具</span>
               </div>
               <div class="controls-stack" id="controls-container">
                 <!-- Sliders dynamically rendered per machine -->
@@ -415,10 +404,21 @@
               </div>
             </div>
 
-            <div class="console-panel" aria-live="polite">
+            <div class="telemetry-bar" id="telemetry-bar" aria-live="polite">
+              <!-- Live 4-cell engineering telemetry rendered by app.js -->
+            </div>
+
+            <div class="mission-bar" id="mission-bar" aria-live="polite">
+              <!-- Live interactive mission guidance & status rendered by app.js -->
+            </div>
+          </div>
+
+          <!-- Right: Engineering Part Inspector -->
+          <div class="lab-console">
+            <div class="console-panel console-panel-inspector" aria-live="polite">
               <div class="console-panel-head">
                 <h3 class="console-panel-title">構造點擊解說</h3>
-                <span class="console-hint">可點機身編號或按鈕</span>
+                <span class="console-hint">點擊機身編號或按鈕</span>
               </div>
               <div class="part-pills" id="part-pills" role="tablist" aria-label="機具構造部位清單">
                 <!-- Part pills rendered dynamically -->

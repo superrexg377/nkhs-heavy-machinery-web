@@ -916,7 +916,24 @@ a {
 .stage-svg {
   width: 100%;
   height: auto;
+  max-height: 350px;
   display: block;
+}
+
+/* Docked Hydraulic Controls directly beneath Machine Viewport */
+.stage-controls-dock {
+  padding: 13px 16px 14px;
+  background: #161b21;
+  border-top: 1px solid var(--line-dark-strong);
+  min-width: 0;
+}
+
+.controls-dock-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
 }
 
 /* Clickable Engineering Hotspots inside SVG */
@@ -964,7 +981,7 @@ a {
   stroke: #ffffff;
 }
 
-/* Live Telemetry Strip under SVG */
+/* Live Telemetry Strip under Controls */
 .telemetry-bar {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -975,10 +992,11 @@ a {
 
 .telemetry-cell {
   background: var(--steel-900);
-  padding: 10px 14px;
+  padding: 9px 13px;
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-width: 0;
 }
 
 .telemetry-label {
@@ -988,7 +1006,7 @@ a {
 
 .telemetry-value {
   font-family: var(--font-mono);
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   font-weight: 700;
   color: var(--ink-on-dark);
 }
@@ -1012,7 +1030,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 13px 16px;
+  padding: 12px 16px;
   background: var(--steel-850);
   border-top: 1px solid var(--line-dark);
 }
@@ -1043,7 +1061,7 @@ a {
 }
 
 .mission-text {
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   color: var(--ink-on-dark);
   line-height: 1.45;
 }
@@ -1055,11 +1073,12 @@ a {
   margin-top: 2px;
 }
 
-/* Right Column: Control Console + Part Inspector */
+/* Right Column: Engineering Part Inspector */
 .lab-console {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  min-width: 0;
 }
 
 .console-panel {
@@ -1067,6 +1086,13 @@ a {
   border: 1px solid var(--line-dark-strong);
   border-radius: var(--radius-md);
   padding: 18px 20px;
+  min-width: 0;
+}
+
+.console-panel-inspector {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .console-panel-head {
@@ -1081,7 +1107,7 @@ a {
 
 .console-panel-title {
   margin: 0;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--ink-on-dark);
   display: flex;
@@ -1090,21 +1116,23 @@ a {
 }
 
 .console-hint {
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   color: var(--ink-on-dark-muted);
+  flex-shrink: 0;
 }
 
-/* Industrial Hydraulic Sliders */
+/* Industrial Hydraulic Sliders (Compact 2-Column Dock Grid) */
 .controls-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px;
 }
 
 .control-row {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
+  min-width: 0;
 }
 
 .control-label-line {
@@ -1112,19 +1140,24 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
+  min-width: 0;
 }
 
 .control-label {
   font-weight: 600;
   color: var(--ink-on-dark);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .control-readout {
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--amber-400);
   font-weight: 600;
+  flex-shrink: 0;
 }
 
 .industrial-range {
@@ -1141,8 +1174,8 @@ a {
 .industrial-range::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
   border-radius: 4px;
   background: var(--amber-500);
   border: 2px solid var(--steel-950);
@@ -1157,8 +1190,8 @@ a {
 }
 
 .industrial-range::-moz-range-thumb {
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
   border-radius: 4px;
   background: var(--amber-500);
   border: 2px solid var(--steel-950);
@@ -1166,16 +1199,16 @@ a {
   cursor: grab;
 }
 
-/* Safety Interlock / Special Action Box inside Control Panel */
+/* Safety Interlock / Special Action Box inside Control Dock */
 .safety-box {
-  margin-top: 14px;
-  padding: 12px 14px;
+  margin-top: 11px;
+  padding: 10px 12px;
   border-radius: var(--radius-sm);
   background: var(--steel-850);
   border: 1px solid var(--line-dark);
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 8px;
 }
 
 .safety-check {
@@ -1913,6 +1946,10 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .stage-svg {
+    max-height: 300px;
+  }
+
   .roadmap-layout {
     grid-template-columns: 1fr;
   }
@@ -2002,6 +2039,17 @@ a {
 
   .faq-answer {
     padding: 0 18px 18px 18px;
+  }
+}
+
+@media (max-width: 540px) {
+  .stage-svg {
+    max-height: 235px;
+  }
+
+  .controls-stack {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 }
 
